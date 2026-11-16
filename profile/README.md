@@ -11,7 +11,7 @@
 <a href="https://livepreview.usecartouche.com/satiscorp/"><img src="https://livepreview.usecartouche.com/satiscorp/brand/badges/offline.svg" alt="SatisCorp: works offline" height="22"></a>
 <a href="https://livepreview.usecartouche.com/satiscorp/"><img src="https://livepreview.usecartouche.com/satiscorp/brand/badges/no-telemetry.svg" alt="SatisCorp: no telemetry" height="22"></a>
 
-[Website](https://livepreview.usecartouche.com/satiscorp/) · [Brand guidelines](https://livepreview.usecartouche.com/satiscorp/brand) · [Branding repository](https://github.com/SatisCorprperation/Branding)
+[Website](https://livepreview.usecartouche.com/satiscorp/) · [Brand guidelines](https://livepreview.usecartouche.com/satiscorp/brand) · [Branding repository](https://github.com/SatisCorprperation/Branding) · [Meet the team](https://github.com/SatisCorprperation/Members)
 
 </div>
 
